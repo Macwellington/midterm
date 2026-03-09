@@ -1,0 +1,17 @@
+.foodContainer {
+    display: Flex;
+    justify-content: center;
+    gap:30px;
+    margin-top:20px;
+}
+
+.food{
+    width:200px;
+    border-radius:15px;
+    margin-top:50px;
+}
+a{
+    text-align: center;
+    text-decoration: none;
+    color:black;
+}
